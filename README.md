@@ -1,16 +1,12 @@
-## Hi there 👋
+### Olá, eu sou o Patrick! 👋
+Atualmente curso Sistemas de Informação na PUC Minas e busco constantemente unir a lógica de desenvolvimento com as melhores práticas de segurança da informação. Tenho experiência prática no desenvolvimento de sistemas corporativos, desde a estruturação de bancos de dados até a entrega de interfaces funcionais.
 
-<!--
-**patrickpatricio/patrickpatricio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🛠️ Tecnologias & Competências
+  - Linguagens: C#, Java, Python e JavaScript;
+  - Banco de Dados: Experiência com MySQL e Oracle ERP;
+  - BI & Dados: Domínio em Power BI e Excel para análise de métricas;
+  - Segurança: Atualmente cursando Junior Cybersecurity Analyst na Cisco Networking Academy;
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📈 Projetos em Destaque
+  - Sistema Gamificado (ENGETAK): Desenvolvimento de uma aplicação WinForms em C# com arquitetura em camadas para medição de desempenho e produtividade.
+  - Gestão de Estacionamento: Solução em .NET para controle de fluxo e tarifação automática de veículos.
